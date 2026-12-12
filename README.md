@@ -1,110 +1,98 @@
-<div align="center">
+## Full Stack Developer | Web & Mobile
 
-# Nadège TOVIHOUANDE
+Développeuse Full Stack basée à Cotonou, au Bénin. Je conçois et développe des applications web et mobiles, de la conception des interfaces à l'implémentation des API et à la gestion des bases de données.
 
-### Full Stack Developer | Web & Mobile
+Mon travail consiste à transformer des besoins concrets en solutions numériques fonctionnelles, structurées et évolutives.
 
-Développeuse Full Stack, je conçois et développe des applications web et mobiles, de la conception des interfaces à la mise en place des API et des bases de données.
-
-**Cotonou, Benin**
-
-</div>
+Je m'intéresse également à la FinTech, à la cybersécurité et au Machine Learning.
 
 ---
 
-## What I Work On
+## Areas of Expertise
 
-- **Full-Stack Development:** Design and development of web applications.
-- **Backend Development:** REST API development and business logic implementation.
-- **Frontend Development:** Responsive and user-friendly interfaces.
-- **Mobile Development:** Cross-platform mobile applications with Flutter.
-- **Database Design:** Relational database modeling and management.
+| Domain | Description |
+|:---|:---|
+| **Frontend Development** | Conception d'interfaces web modernes, responsives et intuitives. |
+| **Backend Development** | Développement d'API REST, logique métier et architecture applicative. |
+| **Mobile Development** | Développement d'applications multiplateformes avec Flutter. |
+| **Database Management** | Modélisation, conception et gestion de bases de données relationnelles. |
 
-## Tech Stack
+## Technical Skills
 
-<table>
-  <tr>
-    <th>Frontend</th>
-    <th>Backend</th>
-    <th>Mobile</th>
-    <th>Database</th>
-    <th>Tools</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=python,fastapi,php,laravel" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=dart,flutter" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=postgres,mysql" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode" />
-    </td>
-  </tr>
-</table>
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" alt="Frontend technologies" />
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,php,laravel" alt="Backend technologies" />
+
+**Mobile Development**
+
+<img src="https://skillicons.dev/icons?i=dart,flutter" alt="Mobile technologies" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql" alt="Database technologies" />
+
+**Tools & Environment**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode" alt="Development tools" />
 
 ---
 
 ## Selected Projects
 
 | Project | Description | Technologies |
-|---|---|---|
-| **LyteFood** | Order management, delivery tracking and payment integration platform. | FastAPI, React, PostgreSQL |
-| **Culture Bénin** | Digital platform dedicated to promoting Beninese cultural heritage. | See repository |
-| **Todo List** | Mobile application for task management and organization. | Flutter |
-| **My Event** | Application for planning and managing personal events. | See repository |
+|:---|:---|:---|
+| **LyteFood** | Plateforme de gestion des commandes et livraisons avec intégration de paiement et suivi en temps réel. | FastAPI, React, PostgreSQL |
+| **Culture Bénin** | Plateforme numérique dédiée à la valorisation du patrimoine culturel béninois et à la gestion de contenus. | Voir le dépôt |
+| **Todo List** | Application mobile de gestion et d'organisation des tâches quotidiennes. | Flutter |
+| **My Event** | Application de planification et de gestion d'événements personnels. | Voir le dépôt |
 
 ---
 
+## Areas of Interest
+
+- **FinTech:** Solutions de paiement et technologies financières.
+- **Cybersecurity:** Sécurité des applications, analyse de vulnérabilités et tests d'intrusion.
+- **Artificial Intelligence:** Machine Learning et intégration de fonctionnalités intelligentes.
+
 ## Development Philosophy
 
-I focus on building applications that are:
+I believe good software is built on three fundamental principles:
 
-- **Well-structured:** Clean architecture and maintainable code.
-- **Functional:** Solutions addressing real-world needs.
-- **Reliable:** Applications designed with consistency and quality in mind.
-- **User-centered:** Interfaces that provide intuitive experiences.
+- **Clarity:** Well-organized architecture and maintainable code.
+- **Reliability:** Functional solutions designed to address real-world problems.
+- **Continuous Improvement:** Learning, experimenting and refining development practices.
 
-My approach combines practical problem-solving, continuous learning and attention to software quality.
-
-## Beyond Development
-
-My technical interests also extend to:
-
-- Financial Technology (FinTech)
-- Cybersecurity and Application Security
-- Artificial Intelligence and Machine Learning
-
-I am continuously expanding my knowledge in these fields through practical projects and self-directed learning.
+My goal is to contribute to building useful, reliable and sustainable digital solutions.
 
 ---
 
 ## GitHub Statistics
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Chariane&show_icons=true&theme=github_dark&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chariane&layout=compact&theme=github_dark&hide_border=true" />
-
+<div align="left">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Chariane&show_icons=true&theme=github_dark&hide_border=true"
+    height="160"
+    alt="GitHub statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chariane&layout=compact&theme=github_dark&hide_border=true"
+    height="160"
+    alt="Most used programming languages"
+  />
 </div>
 
 ---
 
 ## Contact
 
-- **Email:** nadegetovihouande@gmail.com
-- **LinkedIn:** [Nadège TOVIHOUANDE](https://www.linkedin.com/in/nadege-tovihouande-3850922b7/)
+- **Email:** [nadegetovihouande@gmail.com](mailto:nadegetovihouande@gmail.com)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/nadege-tovihouande-3850922b7/)
 - **Location:** Cotonou, Benin
 
-<div align="center">
+---
 
-*Building meaningful digital solutions through technology.*
-
-</div>
+*Building thoughtful solutions through technology and continuous learning.*
