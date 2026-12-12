@@ -1,54 +1,69 @@
-# 👋 Salut, moi c'est Nadège TOVIHOUANDE
+# Nadège TOVIHOUANDE
 
-**Développeuse Web & Mobile | Étudiante en Licence 3 (Analyse Informatique et Programmation) à l'ENEAM**
+**Développeuse Full Stack | Web & Mobile**
 
-Je conçois des applications modernes avec React, FastAPI et Laravel. Passionnée par la Fintech et la Cybersécurité, je me forme actuellement sur **TryHackMe** pour devenir Pentester.
+Développeuse diplômée d'une licence en Analyse Informatique et Programmation à l'ENEAM (Université d'Abomey-Calavi), je conçois et développe des applications web et mobiles en mettant l'accent sur la qualité du code, la structuration des applications et la résolution de problèmes concrets.
+
+J'interviens aussi bien sur le développement backend que frontend, de la conception des API à la réalisation des interfaces utilisateur et à l'intégration des bases de données.
+
+Je m'intéresse particulièrement aux technologies financières (FinTech), à la cybersécurité et à l'intelligence artificielle. Je continue d'approfondir mes connaissances dans ces domaines à travers la pratique et l'apprentissage continu.
+
+## Compétences techniques
+
+**Langages**
+
+- Python, JavaScript, PHP, Dart, HTML, CSS
+
+**Frameworks et bibliothèques**
+
+- Backend : FastAPI, Laravel
+- Frontend : React.js, Next.js
+- Mobile : Flutter
+
+**Bases de données**
+
+- PostgreSQL, MySQL
+
+**Outils et environnement**
+
+- Git, GitHub, Docker, Postman, VS Code, Linux
+
+**Domaines d'intérêt**
+
+- FinTech
+- Cybersécurité et sécurité des applications
+- Machine Learning et intelligence artificielle
+
+## Projets
+
+### LyteFood
+
+Plateforme de gestion de commandes et de livraisons intégrant un système de paiement et le suivi des livraisons en temps réel.
+
+### Culture Bénin
+
+Plateforme numérique dédiée à la valorisation et à la promotion du patrimoine culturel béninois, avec gestion de contenus et fonctionnalités premium.
+
+### Todo List
+
+Application mobile de gestion de tâches permettant d'organiser et de suivre ses activités quotidiennes.
+
+### My Event
+
+Application de gestion d'événements personnels facilitant la planification et l'organisation des activités.
+
+## Formation et apprentissage
+
+- Licence en Analyse Informatique et Programmation — ENEAM, Université d'Abomey-Calavi.
+- Approfondissement des compétences en développement web et mobile.
+- Formation continue en cybersécurité et en Machine Learning.
+
+## Me contacter
+
+- **Email :** [nadegetovihouande@gmail.com](mailto\:nadegetovihouande@gmail.com)
+- **LinkedIn :** Nadège TOVIHOUANDE
+- **Localisation :** Cotonou, Bénin
 
 ---
 
-### 💻 Compétences Techniques
-
-- **Langages :** HTML, CSS, JavaScript, Python, Dart, PHP
-- **Frameworks :** Flutter, React.js, FastAPI, Laravel
-- **Bases de données :** PostgreSQL, MySQL
-- **Sécurité :** Pentesting (TryHackMe), Sécurité des API, Analyse de vulnérabilités
-- **Outils :** GitHub, VS Code, Trello, Linux
-
----
-
-### 🛡️ Focus Cybersécurité
-
-📖 **Cybersecurity Notes** - Je documente mon apprentissage et mes résumés de cours pour devenir Pentester.  
-[Accéder à mes notes de cours](https://github.com/Chariane/cybersecurity-notes)
-
----
-
-### 🚀 Projets Clés
-
-🍴 **LyteFood** - Plateforme de gestion des commandes et livraisons avec intégration de paiements.
-[Voir le repo](https://github.com/Chariane/LyteFood)
-
-🇧🇯 **Culture Béninoise** - Plateforme dédiée à la culture avec contenu premium sécurisé.
-[Voir le repo](https://github.com/Chariane/culture-benin)
-
-✅ **Todo List App** - Application mobile de gestion de tâches performante.
-[Voir le repo](https://github.com/Michaeltheonlyone/todo-list-app)
-
-📅 **My Event** - Système de gestion d'événements personnels.
-[Voir le repo](https://github.com/Chariane/my_event)
-
----
-
-### 📊 Statistiques GitHub
-
-![Stats de Nadège](https://github-readme-stats.vercel.app/api?username=Chariane&show_icons=true&theme=tokyonight)
-![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chariane&layout=compact&theme=tokyonight)
-
----
-
-### 📫 Me contacter ou collaborer
-
-- 📱 **WhatsApp :** [+229 01 52 82 13 06](https://wa.me/2290152821306)
-- 📧 **Email :** [nadegetovihouande@gmail.com](mailto:nadegetovihouande@gmail.com)
-- 💼 **LinkedIn :** [Nadège TOVIHOUANDE](https://www.linkedin.com/in/nadège-tovihouande-3850922b7)
-- 📍 Cotonou, Bénin
+*Concevoir, développer et améliorer des solutions numériques utiles.*
