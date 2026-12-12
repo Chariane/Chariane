@@ -41,17 +41,6 @@ Je m'intéresse également à la FinTech, à la cybersécurité et au Machine Le
 
 ---
 
-## Selected Projects
-
-| Project | Description | Technologies |
-|:---|:---|:---|
-| **LyteFood** | Plateforme de gestion des commandes et livraisons avec intégration de paiement et suivi en temps réel. | FastAPI, React, PostgreSQL |
-| **Culture Bénin** | Plateforme numérique dédiée à la valorisation du patrimoine culturel béninois et à la gestion de contenus. | Voir le dépôt |
-| **Todo List** | Application mobile de gestion et d'organisation des tâches quotidiennes. | Flutter |
-| **My Event** | Application de planification et de gestion d'événements personnels. | Voir le dépôt |
-
----
-
 ## Areas of Interest
 
 - **FinTech:** Solutions de paiement et technologies financières.
@@ -90,7 +79,7 @@ My goal is to contribute to building useful, reliable and sustainable digital so
 ## Contact
 
 - **Email:** [nadegetovihouande@gmail.com](mailto:nadegetovihouande@gmail.com)
-- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/nadege-tovihouande-3850922b7/)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/nad%C3%A8ge-tovihouande-3850922b7/)
 - **Location:** Cotonou, Benin
 
 ---
