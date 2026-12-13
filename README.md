@@ -45,21 +45,12 @@ Je m'intéresse particulièrement à la FinTech, à la cybersécurité et au Mac
 
 ## Selected Projects
 
-### LyteFood
-Plateforme de gestion des commandes et des livraisons intégrant les paiements et le suivi en temps réel.
-
-**Technologies:** FastAPI, React, PostgreSQL.
-
-### Culture Bénin
-Plateforme numérique dédiée à la valorisation du patrimoine culturel béninois et à la gestion de contenus.
-
-### Todo List
-Application mobile dédiée à la gestion et à l'organisation des tâches quotidiennes.
-
-**Technologie:** Flutter.
-
-### My Event
-Application de planification et de gestion d'événements personnels.
+| Project | Description | Technologies |
+|:---|:---|:---|
+| **AfriqFood** | Plateforme de gestion des commandes et des livraisons intégrant les paiements et le suivi en temps réel. | FastAPI, React, PostgreSQL |
+| **Culture Bénin** | Plateforme numérique dédiée à la valorisation du patrimoine culturel béninois et à la gestion de contenus. | — |
+| **Todo List** | Application mobile dédiée à la gestion et à l'organisation des tâches quotidiennes. | Flutter |
+| **My Event** | Application de planification et de gestion d'événements personnels. | — |
 
 ---
 
