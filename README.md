@@ -47,10 +47,12 @@ Je m'intéresse particulièrement à la FinTech, à la cybersécurité et au Mac
 
 | Project | Description | Technologies |
 |:---|:---|:---|
-| **AfriqFood** | Plateforme de gestion des commandes et des livraisons intégrant les paiements et le suivi en temps réel. | FastAPI, React, PostgreSQL |
-| **Culture Bénin** | Plateforme numérique dédiée à la valorisation du patrimoine culturel béninois et à la gestion de contenus. | — |
-| **Todo List** | Application mobile dédiée à la gestion et à l'organisation des tâches quotidiennes. | Flutter |
-| **My Event** | Application de planification et de gestion d'événements personnels. | — |
+| **K-Planer — Gestion d’équipe** | Centralise tâches, suivi du temps et coordination d’équipe en temps réel. | FastAPI, React, PostgreSQL |
+| **Danxomè — Culture Bénin** | Rend le patrimoine culturel béninois accessible à travers des récits et des territoires. | Laravel, React, PostgreSQL |
+| **Ago — Plateforme de cérémonies** | Relie organisateurs et prestataires autour des offres, des budgets et du suivi des réservations. | FastAPI, Next.js, PostgreSQL |
+| **AfriqFood — Commande & livraison** | Relie clients, restaurant et livreurs, du choix du menu au paiement et au suivi de livraison. | FastAPI, React, PostgreSQL |
+| **ShopHub — Marketplace mobile** | Réunit gestion de boutique et parcours d’achat dans une application mobile multi-vendeurs. | Flutter, Dart, FastAPI |
+| **Garage Finder — Proximité** | Aide à trouver rapidement des garages qualifiés selon la ville et la spécialité mécanique. | Flutter, GoRouter, Provider |
 
 ---
 
