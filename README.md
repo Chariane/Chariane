@@ -1,4 +1,4 @@
-## Full Stack Developer | Web & Mobile
+# Full Stack Developer | Web & Mobile
 
 Développeuse Full Stack basée à Cotonou, au Bénin. Je conçois et développe des applications web et mobiles, de la conception des interfaces à l'implémentation des API et à la gestion des bases de données.
 
@@ -45,14 +45,35 @@ Je m'intéresse particulièrement à la FinTech, à la cybersécurité et au Mac
 
 ## Selected Projects
 
-| Project | Description | Technologies |
-|:---|:---|:---|
-| **K-Planer — Gestion d’équipe** | Centralise tâches, suivi du temps et coordination d’équipe en temps réel. | FastAPI, React, PostgreSQL |
-| **Danxomè — Culture Bénin** | Rend le patrimoine culturel béninois accessible à travers des récits et des territoires. | Laravel, React, PostgreSQL |
-| **Ago — Plateforme de cérémonies** | Relie organisateurs et prestataires autour des offres, des budgets et du suivi des réservations. | FastAPI, Next.js, PostgreSQL |
-| **AfriqFood — Commande & livraison** | Relie clients, restaurant et livreurs, du choix du menu au paiement et au suivi de livraison. | FastAPI, React, PostgreSQL |
-| **ShopHub — Marketplace mobile** | Réunit gestion de boutique et parcours d’achat dans une application mobile multi-vendeurs. | Flutter, Dart, FastAPI |
-| **Garage Finder — Proximité** | Aide à trouver rapidement des garages qualifiés selon la ville et la spécialité mécanique. | Flutter, GoRouter, Provider |
+### K-Planer — Gestion d’équipe
+Plateforme collaborative de gestion de projets intégrant le suivi des tâches, la gestion des équipes et une messagerie intégrée.
+
+**Technologies:** FastAPI, React, PostgreSQL, Tailwind CSS.
+
+### Danxomè — Culture Bénin
+Plateforme numérique dédiée à la valorisation du patrimoine culturel béninois à travers des récits et des contenus organisés par territoires.
+
+**Technologies:** Laravel, React, PostgreSQL.
+
+### Ago — Plateforme de cérémonies
+Plateforme web mettant en relation les organisateurs de cérémonies et les prestataires de services, avec gestion des offres, des budgets et des réservations.
+
+**Technologies:** FastAPI, Next.js, PostgreSQL.
+
+### AfriqFood — Commande & livraison
+Plateforme FoodTech reliant clients, restaurants et livreurs, avec gestion des commandes, des paiements et du suivi des livraisons.
+
+**Technologies:** FastAPI, React, PostgreSQL.
+
+### ShopHub — Marketplace mobile
+Application mobile multi-vendeurs combinant la gestion des boutiques et un parcours d'achat sur mobile.
+
+**Technologies:** Flutter, Dart, FastAPI.
+
+### Garage Finder — Proximité
+Application mobile permettant de rechercher des garages selon leur localisation et leur spécialité mécanique.
+
+**Technologies:** Flutter, GoRouter, Provider.
 
 ---
 
@@ -114,10 +135,24 @@ My goal is to contribute to building useful, reliable and sustainable digital so
 
 ## Contact
 
-- **Email:** [nadegetovihouande@gmail.com](mailto:nadegetovihouande@gmail.com)
-- **LinkedIn:** [Nadège TOVIHOUANDE](https://www.linkedin.com/in/nad%C3%A8ge-tovihouande-3850922b7/)
-- **Location:** Cotonou, Benin
+<div align="left">
+  <a href="mailto:nadegetovihouande@gmail.com" title="Send me an email">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Gmail" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/nad%C3%A8ge-tovihouande-3850922b7/" target="_blank" title="LinkedIn Profile">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="36" height="36" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://nadegetovihouande.vercel.app/" target="_blank" title="My Portfolio">
+    <img src="./assets/portfolio-icon.png" width="42" height="42" alt="Portfolio" />
+  </a>
+</div>
+
+<p>Cotonou, Benin</p>
 
 ---
 
-*Building thoughtful solutions through technology and continuous learning.*
+<p align="center">
+  <i>Building thoughtful solutions through technology and continuous learning.</i>
+</p>
