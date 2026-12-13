@@ -42,40 +42,16 @@ Je m'intéresse particulièrement à la FinTech, à la cybersécurité et au Mac
 <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode" alt="Development tools" />
 
 ---
-
 ## Selected Projects
 
-### K-Planer — Gestion d’équipe
-Plateforme collaborative de gestion de projets intégrant le suivi des tâches, la gestion des équipes et une messagerie intégrée.
-
-**Technologies:** FastAPI, React, PostgreSQL, Tailwind CSS.
-
-### Danxomè — Culture Bénin
-Plateforme numérique dédiée à la valorisation du patrimoine culturel béninois à travers des récits et des contenus organisés par territoires.
-
-**Technologies:** Laravel, React, PostgreSQL.
-
-### Ago — Plateforme de cérémonies
-Plateforme web mettant en relation les organisateurs de cérémonies et les prestataires de services, avec gestion des offres, des budgets et des réservations.
-
-**Technologies:** FastAPI, Next.js, PostgreSQL.
-
-### AfriqFood — Commande & livraison
-Plateforme FoodTech reliant clients, restaurants et livreurs, avec gestion des commandes, des paiements et du suivi des livraisons.
-
-**Technologies:** FastAPI, React, PostgreSQL.
-
-### ShopHub — Marketplace mobile
-Application mobile multi-vendeurs combinant la gestion des boutiques et un parcours d'achat sur mobile.
-
-**Technologies:** Flutter, Dart, FastAPI.
-
-### Garage Finder — Proximité
-Application mobile permettant de rechercher des garages selon leur localisation et leur spécialité mécanique.
-
-**Technologies:** Flutter, GoRouter, Provider.
-
----
+| Project | Description | Technologies |
+|:---|:---|:---|
+| **K-Planer — Gestion d’équipe** | Plateforme de gestion d'équipe centralisant les tâches, le suivi du temps et la coordination en temps réel. | FastAPI, React, PostgreSQL |
+| **Danxomè — Culture Bénin** | Plateforme dédiée à la valorisation du patrimoine culturel béninois à travers des récits et des territoires. | Laravel, React, PostgreSQL |
+| **Ago — Plateforme de cérémonies** | Plateforme reliant organisateurs et prestataires autour des offres, des budgets et du suivi des réservations. | FastAPI, Next.js, PostgreSQL |
+| **AfriqFood — Commande & livraison** | Solution reliant clients, restaurants et livreurs, du choix du menu au paiement et au suivi des livraisons. | FastAPI, React, PostgreSQL |
+| **ShopHub — Marketplace mobile** | Application mobile multi-vendeurs combinant la gestion de boutiques et un parcours d'achat. | Flutter, Dart, FastAPI |
+| **Garage Finder — Proximité** | Application mobile permettant de trouver des garages qualifiés selon la ville et la spécialité mécanique. | Flutter, GoRouter, Provider |
 
 ## Areas of Interest
 
